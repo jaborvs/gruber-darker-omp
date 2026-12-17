@@ -27,6 +27,8 @@ omp reloads custom themes when the file changes.
 
 - [gruber-darker-foot](https://github.com/jaborvs/gruber-darker-foot): the same palette for the foot terminal. With it, the terminal background matches the omp theme.
 - [gruber-minimal-obsidian](https://github.com/jaborvs/gruber-minimal-obsidian): a minimal Obsidian theme on the same palette.
+- [gruber-darker-sway](https://github.com/jaborvs/gruber-darker-sway): the same palette for sway window borders and the swaybar.
+- [gruber-darker-waybar](https://github.com/jaborvs/gruber-darker-waybar): the same palette for Waybar.
 
 ## Credits
 
